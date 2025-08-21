@@ -1,47 +1,52 @@
 h2 {
-  color: #2d875e;
+  color: #8E44AD; /* Rich purple */
   text-align: center;
-  margin-bottom: 20px;
-  font-size: 26px;
-  font-weight: 600;
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-family: 'Merriweather', serif;
+  font-weight: 700;
 }
-
 
 label {
   display: block;
   max-width: 380px;
-  margin: 0 auto 0px auto;
-  font-weight: 500;
-  color: #333;
+  margin: 0 auto 10px auto;
+  font-weight: 600;
+  color: #4E342E; /* Deep brown */
+  font-family: 'Lato', sans-serif;
 }
 
 input[type="number"] {
   width: 100%;
-  padding: 10px;
-  /* margin-top: 5px; */
-  border-radius: 6px;
-  border: 1px solid #ccc;
-  font-size: 14px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #A1887F; /* Soft brown */
+  font-size: 15px;
+  font-family: 'Lato', sans-serif;
+  box-sizing: border-box;
 }
 
 button {
   display: block;
-  width: 400px;
-  margin-left: 515px;
-  margin-top: 0px;
-  padding: 12px;
-  background: linear-gradient(90deg,#57d960, #1565c0);
+  width: 100%;
+  max-width: 400px;
+  margin: 20px auto 0 auto;
+  padding: 14px;
+  background: linear-gradient(90deg,#FF8A65, #6A1B9A); /* Coral to violet */
   border: none;
-  border-radius: 6px;
+  border-radius: 8px;
   color: white;
-  font-size: 16px;
+  font-size: 17px;
+  font-family: 'Lato', sans-serif;
   cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
 }
 
 button:hover {
-  background: linear-gradient(90deg,#2e7d32, #1565c0);
+  background: linear-gradient(90deg,#E64A19, #4A148C); /* Darker gradient */
   transform: translateY(-2px);
 }
-.btn:active {
+
+button:active {
   transform: translateY(0);
 }

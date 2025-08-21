@@ -1,31 +1,33 @@
 .title {
   text-align: center;
-  color: #2196F3;
+  color: #D35400; /* Vibrant burnt orange */
   margin-bottom: 20px;
   font-size: 30px;
+  font-family: 'Georgia', serif;
 }
 
 .home-container {
   max-width: 800px;
   margin: 0 auto;
   padding: 20px;
-  background: #ffffff;
+  background: #FAF3E0; /* Soft cream */
   border-radius: 10px;
-  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+  font-family: 'Segoe UI', sans-serif;
 }
 
 .home-container p {
   font-size: 18px;
-  color: #333;
+  color: #5D4037; /* Rich brown */
   text-align: justify;
-  line-height: 1.6;
+  line-height: 1.7;
   margin-bottom: 15px;
 }
 
 .home-container ul {
   margin: 10px 0 20px 40px;
   font-size: 16px;
-  color: #444;
+  color: #6D4C41; /* Warm brown */
 }
 
 .home-container li {

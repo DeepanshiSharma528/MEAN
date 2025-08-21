@@ -1,34 +1,37 @@
 h2 {
-  color: #333;
+  color: #6D4C41; /* Warm chocolate brown */
   text-align: center;
   margin-bottom: 20px;
+  font-family: 'Merriweather', serif;
 }
 
 table {
   width: 90%;
   margin: 0 auto;
   border-collapse: collapse;
-  background: #ffffff;
-  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
-  border-radius: 8px;
+  background: #FFF8F0; /* Soft cream */
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.08);
+  border-radius: 10px;
   overflow: hidden;
+  font-family: 'Lato', sans-serif;
 }
 
 thead {
-  background: #4CAF50;
-  color: white;
+  background: #BF360C; /* Deep burnt orange */
+  color: #FFFDE7; /* Pale yellow-white */
 }
 
 th, td {
   text-align: center;
-  padding: 12px;
-  font-size: 14px;
+  padding: 14px;
+  font-size: 15px;
+  color: #4E342E; /* Rich brown */
 }
 
 tbody tr:nth-child(even) {
-  background: #f4f6f9;
+  background: #FBE9E7; /* Light peach */
 }
 
 tbody tr:hover {
-  background: #e0f7fa;
+  background: #FFE0B2; /* Soft amber */
 }
